@@ -1,0 +1,44 @@
+/*Section For Minimalist*/
+.MiniMalist {
+background-color: #DCDCDC;
+height: 20vh;
+display: flex;
+align-items: center;
+flex-direction: column;
+justify-content: center;
+gap: 5rem;
+font-family: "Poppins", sans-serif;
+font-style: italic;
+animation: MiniMalistPop both;
+animation-timeline: view(70% 5%);
+}
+@keyframes MiniMalistPop {
+    from {
+    opacity: 0;
+    transform: translateY(12vh);
+    }
+    to {
+           opacity: 1;
+    transform: translateY(0vh);
+    }
+}
+.MiniMalist p {
+margin-bottom: -3.5rem;
+font-size: 30px;
+text-align: center;
+letter-spacing: 5px;
+font-weight: 200;
+}
+.MiniMalist button {
+padding: 5px 15px;
+border-radius: 12px;
+font-weight: bolder;
+font-size: 20px;
+cursor: pointer;
+border: none;
+transition: 0.3s;
+}
+.MiniMalist button:hover {
+    scale: 1.05;
+    
+}

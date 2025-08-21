@@ -1,0 +1,113 @@
+.F_C {
+    height:120vh;
+    background: #DFDFDF;
+}
+.Parents {
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+.Child1{
+flex: 1;
+}
+.S_C {
+display: flex;
+flex-direction: column;
+justify-content: center;
+margin-top: 2vh;
+height: 100%;
+margin-left: 4rem;
+        animation: LastImgPop2Text2 both;
+animation-timeline: view(90% 5%);
+}
+@keyframes LastImgPop2Text2 {
+  from {
+    opacity: 0;
+   transform: translateX(-40vh);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.S_C span {
+  height: 5vh;
+  width: 5vh;
+  background: #086A0D; /* change color if you want */
+  cursor: pointer;
+  -webkit-clip-path: polygon(
+    50% 0%,
+    61% 35%,
+    98% 35%,
+    68% 57%,
+    79% 91%,
+    50% 70%,
+    21% 91%,
+    32% 57%,
+    2% 35%,
+    39% 35%
+  );
+  clip-path: polygon(
+    50% 0%,
+    61% 35%,
+    98% 35%,
+    68% 57%,
+    79% 91%,
+    50% 70%,
+    21% 91%,
+    32% 57%,
+    2% 35%,
+    39% 35%
+  );
+  display: inline-block;
+}
+.S_C p {
+    font-size: 30px;
+   font-family: "Poppins", sans-serif;
+   letter-spacing: 5px;
+}
+.S_C h1 {
+    font-weight: 500;
+    font-size: 25px;
+   font-family: "Poppins", sans-serif;
+   margin-top: 25px;
+   letter-spacing: 2px;
+}
+.S_C label {
+    font-size: 15px;
+    color: #00000053;
+}
+.Child2{
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+.IMG_CO {
+    width: 100%;
+    height: 642px;
+    border-radius: 25px;
+    margin-right: 30px;
+}
+.IMG_CO img {
+    height: 100%;
+    width: 100%;
+      filter: brightness(95%);
+    object-fit: fill;
+            animation: LastImgPop2Text2Img both;
+animation-timeline: view(90% 5%);
+transition: 0.4s;
+cursor: pointer;
+}
+.IMG_CO img:hover {
+  scale: 1.02;
+}
+@keyframes LastImgPop2Text2Img {
+  from {
+    opacity: 0;
+   transform: translateX(40vh);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}

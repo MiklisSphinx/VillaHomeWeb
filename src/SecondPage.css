@@ -1,0 +1,210 @@
+.Second {
+position: relative;
+height: 310vh;
+background-color: #CFCFCF;
+}
+
+.FURNITURES {
+height: 100%;
+display: flex;
+flex-direction: column;
+gap: 6rem;
+width: 100%;
+}
+.FURNITURES p {
+font-size: 150px;
+  font-family: 'Poor Richard', serif;
+}
+@keyframes TextAnimtionBlur {
+   0%{
+        filter: blur(40px);
+   }
+   55%, 45% {
+    filter: blur(0);
+   }
+   100%{
+        filter: blur(40px);
+   } 
+}
+.FURNITURES  :nth-child(1){
+text-align: center; /*F*/
+padding-left: 38rem;
+width: 100%;
+animation: TextAnimtionBlur both linear;
+animation-timeline: view();
+}
+.FURNITURES  :nth-child(2){
+text-align: center;/*u*/
+padding-left: 1rem;
+animation: TextAnimtionBlur both linear;
+animation-timeline: view();
+}
+.FURNITURES  :nth-child(3){
+text-align: center;/*r*/
+padding-right: 35rem;
+animation: TextAnimtionBlur both linear;
+animation-timeline: view();
+}
+.FURNITURES  :nth-child(4){
+text-align: first;/*n*/
+padding-left: 3rem;
+margin-top: 8rem;
+animation: TextAnimtionBlur both linear;
+animation-timeline: view();
+}
+.FURNITURES  :nth-child(5){
+text-align: end;/*i*/
+padding-right: 34rem;
+padding-top: 30px;
+animation: TextAnimtionBlur both linear;
+animation-timeline: view();
+}
+.FURNITURES  :nth-child(6){
+text-align: end;/*t*/
+padding-right: 1rem;
+animation: TextAnimtionBlur both linear;
+animation-timeline: view();
+}
+.FURNITURES  :nth-child(7){
+text-align: end;/*u*/
+padding-right: 12rem;
+animation: TextAnimtionBlur both linear;
+animation-timeline: view();
+}
+.FURNITURES  :nth-child(8){
+text-align: center;/*r*/
+padding-left: 5rem;
+animation: TextAnimtionBlur both linear;
+animation-timeline: view();
+}
+.FURNITURES  :nth-child(9){
+text-align: first;/*e*/
+padding-left: 18rem;
+margin-top: -5rem;
+animation: TextAnimtionBlur both linear;
+animation-timeline: view();
+}
+.Furnitures {
+position: absolute;
+right: 0;
+top: 9rem;
+height: 80vh;
+border: 8px;
+width: 77vh;
+margin-right: 20px;
+z-index: 1;
+ animation: ImageRightPop both;
+animation-timeline: view(70% 20%);
+}
+@keyframes ImageRightPop {
+  from {
+    opacity: 0;
+    transform: translateX(70vh);
+  }
+  to {
+        opacity: 1;
+    transform: translateX(0);
+  }
+}
+.Furnitures img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+border-radius: 8px;
+
+}
+.Furniture2 {
+position: absolute;
+left: -75px;
+top: 18.2cm;
+height: 100vh;
+border: 8px;
+width: 80vh;
+margin-left: 15rem;
+z-index: 0;
+animation:ImageLEftPop both;
+animation-timeline: view(70% 20%);
+}
+@keyframes ImageLEftPop {
+  from {
+    opacity: 0;
+    transform: translateX(-70vh);
+  }
+  to {
+        opacity: 1;
+    transform: translateX(0);
+  }
+}
+.Furniture2 img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+border-radius: 8px;
+}
+.Furniture3 {
+position: absolute;
+right: 8cm;
+top: 37cm;
+height: 80vh;
+border: 8px;
+width: 65vh;
+margin-left: 15rem;
+z-index: 0;
+animation: ImageLEftPop3 both;
+animation-timeline: view(70% 20%);
+}
+@keyframes ImageLEftPop3 {
+  from {
+    opacity: 0;
+    transform: translateX(70vh);
+  }
+  to {
+        opacity: 1;
+    transform: translateX(0);
+  }
+}
+.Furniture3 img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+border-radius: 8px;
+}
+.Paragraph {
+position: absolute;
+left: 45rem;
+top: 26.2cm;
+z-index: 5;
+}
+@keyframes ImageLEftPopText {
+  from {
+    opacity: 0;
+  transform: translateY(50px);
+  }
+  to {
+        opacity: 1;
+    transform: translateX(0);
+  }
+}
+.Paragraph p {
+font-size: 20px;
+width: 100%;
+height: 10vh;
+text-align: center;
+
+}
+.Container__D_F{
+position: absolute;
+text-align: center;
+top: 130vh;
+right: 50px;
+width: 65vh;
+height: 15vh;
+}
+.Container__D_F p{
+font-size: 25px;
+letter-spacing: 2%;
+font-family: "Poor Richard", serif;
+line-height: auto;
+animation: ImageLEftPopText both;
+animation-timeline: view(70% 5%);
+}

@@ -1,0 +1,110 @@
+.FF_C { 
+height: 295px;
+background: #E8E8E8;
+display: flex;
+}
+/*FIRST*/
+.V_C {
+flex: 1;
+}
+.L_Ch1 {
+display: flex;
+flex-direction: column;
+gap: 22px;
+text-align: left;
+padding-left: 10px;
+}
+.L_Ch1 p {
+font-size: 15px;
+color: #656565;
+font-family: "Poppins", sans-serif;
+}
+.L_Ch1 h1 {
+font-size: 40px;
+font-weight: 600;
+padding-top: 35px;
+font-family: "Poppins", sans-serif;
+}
+.FOOTERSS {
+padding-left: 10px;
+padding-top: 10px;
+font-size: 25px;
+font-family: "Poppins", sans-serif;
+padding-top: 35px;
+}
+.FOOTERSSC {
+    
+display: flex;
+flex-direction: column;
+gap: 15px;
+padding-left: 60px;
+padding-top: 10px;
+font-size: medium;
+font-family: "Poppins", sans-serif;
+color: #656565;
+}
+.LOGO_INFO {
+
+margin-top: 5px;
+}
+
+/*SECOND*/
+.V_C2 {
+flex: 1;
+}
+/*THIRD*/
+.V_C3 {
+flex: 1;
+}
+/*FOURTH*/
+.V_C4 {
+flex: 1;
+}
+/*FIFTH*/
+.V_C5 {
+
+flex: 1;
+}
+.V_C5 p {
+
+padding-top: 10px;
+font-size: 15px;
+
+padding-left: 20px;
+font-family: "Poppins", sans-serif;
+color: #656565;
+}
+.V_C5_C {
+display: flex;
+margin-top: 10px;
+font-family: "Poppins", sans-serif;
+position: relative;
+margin-bottom: 5px;
+}
+.V_C5_C button {
+width: 85px;
+height: 27px;
+background: #FFCC00;
+border: none;
+border-radius: 5px;
+font-family: "Poppins", sans-serif;
+
+}
+.B_CC {
+position: absolute;
+right: 56px;
+bottom: 0;
+
+
+}
+.L_C input{
+background: #ffffff;
+color: #9E9B9B;
+border-radius: 12px;
+height: 34px;
+width: 205px;
+border: none;
+font-family: "Poppins", sans-serif;
+margin-left: 20px;
+padding-left: 20px;
+}
