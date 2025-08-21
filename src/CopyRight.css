@@ -1,0 +1,14 @@
+section {
+    height: 79px;
+    background: #FFFFFF;
+   
+        display: flex;
+        align-items: center;
+        justify-content: center;
+            font-family: "Poppins", sans-serif;
+}
+p {
+    font-size: 15px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 530;
+}

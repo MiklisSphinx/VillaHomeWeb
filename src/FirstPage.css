@@ -1,0 +1,152 @@
+.Container {
+font-family: Poppins;
+background-color: #CFCFCF;
+}
+.FirstPage {
+display: flex;
+height: 100vh;
+flex-wrap: wrap;
+position: relative;
+}
+.ScrollDown {
+
+font-size: 1.8rem;
+position: absolute;
+bottom: 0; 
+right: -20px;
+margin-bottom: 30px;
+animation: UpDown infinite 2s;
+cursor: pointer;
+
+}
+@keyframes UpDown {
+0%{
+transform: translateY(0);
+}
+50%{
+transform: translateY(13px);
+}
+100%{
+transform: translateY(0);
+}
+}
+.LeftBox {
+position: relative;
+flex: 1;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+font-family: "Poppins", sans-serif;
+animation: LeftKeyPop both 3s;
+}
+@keyframes LeftKeyPop {
+    from {
+        opacity: 0;
+        transform: translateX(-40vh);
+    }to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.Mini__Logo {
+margin-left: -20rem;
+margin-top: 5rem;
+cursor: pointer;
+}
+.Innovative__Logo {
+font-size: 3rem;
+cursor: pointer;
+letter-spacing: 1px;
+line-height: 1.5;
+margin-top: 20px;
+}
+.QUOTE__BUTTON {
+margin-top: 3rem;
+transition: 0.3s;
+}
+.QUOTE__BUTTON a {
+margin-left: -16rem;
+border: solid black;
+padding: 5px 20px;
+border-radius: 12px;
+color: #000000;
+background: #FFFFFF;
+text-decoration: none;
+}
+.QUOTE__BUTTON:hover {
+    scale: 1.07;
+}
+/*Right Side Index*/
+.RightContainer {
+flex: 1;
+z-index: 0;
+animation: both RightKeyPop 3s;
+}
+@keyframes RightKeyPop {
+    from {
+        opacity: 0;
+        transform: translateX(40vh);
+    }to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.TopIMG1Continaer {
+
+display: flex;
+align-items: center;
+justify-content: center;
+margin-top: 8rem;
+margin-left: 2rem;
+margin-right: 2rem;
+transition: 0.3s;
+}
+.TopIMG1Continaer:hover {
+    scale: 1.01;
+}
+.TopIMG2:hover {
+    scale: 1.01;
+}
+.IMG1 {
+height: 25rem;
+display: flex;
+align-items: center;     /* vertically center */
+justify-content: center; /* horizontally center */
+overflow: hidden;
+border-radius: 8px;
+
+}
+.IMG1 img {
+object-fit: cover;
+width: 100%;
+cursor: pointer;
+
+}
+.TopIMG2 {
+display: flex;
+transition: 0.3s;
+height: 25vh;
+width: 39vh;
+border-radius: 8px;
+overflow: hidden;
+}
+.TopIMG2 img {
+width: 100%;
+object-fit: cover;
+margin-top: -5rem;
+cursor: pointer;
+}
+.IMG3 {
+margin-bottom: -30px;
+}
+.ContainerButtom {
+display: flex;
+gap:1rem;
+align-items: center;
+justify-content: center;
+margin-top: 10px;
+overflow: hidden;
+}

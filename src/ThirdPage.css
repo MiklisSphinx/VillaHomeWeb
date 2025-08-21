@@ -1,0 +1,210 @@
+
+.C_T_P {
+background-color: #DEDEDE;
+height: 365vh;
+}
+.C_IMG {
+height: 100vh;
+font-family: "Poor Richard", serif;
+animation: ThirdImgPop both;
+animation-timeline: view(100% 5%);
+}
+@keyframes ThirdImgPop {
+  from {
+    opacity: 0;
+    transform: translateX(-150vh);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.P1 {
+font-size: 150px;
+margin-top: 2ex;
+margin-left: 1.5ex;
+  font-family: 'Poor Richard', serif;
+  animation: ThirdImgPop both;
+animation-timeline: view(70% 10%);
+}
+@keyframes ThirdImgPop {
+  from {
+    opacity: 0;
+    transform: translateX(-20vh);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.P2 {
+font-size:  45px;
+margin-top: 2ex;
+margin-left: 5ex;
+  font-family: 'Poor Richard', serif;
+    animation: ThirdImgPop both;
+animation-timeline: view(70% 10%);
+}
+.C_IMG img {
+height: 100%;
+width: 100%;
+object-fit: fill;
+filter: brightness(90%);
+  animation: ThirdImgPop2 both;
+animation-timeline: view(95% 5%);
+}
+@keyframes ThirdImgPop2 {
+  from {
+    opacity: 0;
+   transform: translateX(-70vh);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.C_IMG2 {
+margin-top: 50ex;
+
+display: flex;
+height: 80vh;
+}
+.Box_1 {
+flex: 1.3;
+
+}
+.Box_1 img{
+object-fit: fill;
+}
+.Box_2 {
+
+flex: 1;
+display: flex;
+flex-direction: column;
+text-align: center;
+
+}
+.Box_2 h1 {
+flex: 1;
+font-size: 80px;
+margin-top: 3ex;
+font-family: "Poor Richard";
+font-weight: 100;
+  font-family: 'Poor Richard', serif;
+      animation: ThirdImgPop2Text both;
+animation-timeline: view(90% 20%);
+}
+@keyframes ThirdImgPop2Text {
+  from {
+    opacity: 0;
+   transform: translateX(20vh);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.Box_2 p {
+flex: 1;
+font-size: 40px;
+text-align: start;
+margin-top: 5.5ex;
+margin-left: 5vh;
+  font-family: 'Poor Richard', serif;
+        animation: ThirdImgPop2Text both;
+animation-timeline: view(70% 10%);
+}
+/*CARD CODE*/
+.C_C {
+height: 80vh;
+}
+.Box1:hover {
+  scale: 1.02;
+  box-shadow: 0 1px 5px 0.2px #5256525e;
+}
+.H_C {
+margin-top: 10rem;
+}
+.H_C p {
+font-size: 70px;
+padding-left: 5rem;
+font-family: "Poor Richard";
+letter-spacing: 1%;
+        animation: ThirdImgPop2Text2 both;
+animation-timeline: view(90% 10%);
+}
+@keyframes ThirdImgPop2Text2 {
+  from {
+    opacity: 0;
+   transform: translateX(-20vh);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.H_C span {
+border-bottom: solid 5px #FFCC00;
+}
+.B_C {
+margin-top: 5rem;
+display: flex;
+align-items: center;
+flex-direction: row;
+}
+.Box1 {
+/* border: solid blue; */
+        animation: ThirdImgPop2Text2 both;
+animation-timeline: view(95% 5%);
+cursor: pointer;
+transition: 0.3s;
+height: 343px;
+width: 421px;
+margin-left: 2.2rem;
+position: relative;
+border-radius: 25px;
+background: #ECECEC; 
+
+}
+.IMG_C {
+width: 10vh;
+height: 8vh;
+margin: 12px 20px;
+}
+.Box1 img {
+/* border: solid; */
+width: 100%;
+height: 100%;
+object-fit: fill;
+}
+.Box1 h1 {
+font-size: 35px;
+font-family: "Poly", serif;
+margin-left: 20px;
+font-weight: 450;
+}
+.Box1 p {
+font-size: 20px;
+letter-spacing: 2px;
+margin-left: 20px;
+margin-top: 25px;
+font-family: 'Poltawski Nowy', serif;
+}
+.P_C {
+position: absolute;
+right: 1.5rem;
+bottom: 1rem;
+height: 5vh;
+width: 5vh;
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 50px;
+background: #D9D9D9;
+}
+.P_C span {
+font-size: 2rem;
+font-family: Roboto, serif;
+}
+
+
